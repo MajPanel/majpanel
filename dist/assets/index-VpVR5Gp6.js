@@ -10,7 +10,7 @@ Error generating stack: `+e.message+`
       ${s}.classList.add('${e}'.replace('%s', colorScheme));`}let d=u.match(/\[([^[\]]+)\]/);if(d){let[e,t]=d[1].split(`=`);t||(l+=`${s}.removeAttribute('${e}'.replace('%s', light));
       ${s}.removeAttribute('${e}'.replace('%s', dark));`),l+=`
       ${s}.setAttribute('${e}'.replace('%s', colorScheme), ${t?`${t}.replace('%s', colorScheme)`:`""`});`}else u!==`.%s`&&(l+=`${s}.setAttribute('${u}', colorScheme);`);return(0,I.jsx)(`script`,{suppressHydrationWarning:!0,nonce:typeof window>`u`?c:``,dangerouslySetInnerHTML:{__html:`(function() {
-try { 
+try {
   let colorScheme = '';
   const mode = localStorage.getItem('${i}') || '${t}';
   const dark = localStorage.getItem('${a}-dark') || '${r}';
