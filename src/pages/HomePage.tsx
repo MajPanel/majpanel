@@ -64,8 +64,8 @@ const commands = [
 ];
 
 export default function HomePage() {
-    const repositoryUrl = 'https://github.com/majpanel/standard';
-    const docsUrl = 'https://github.com/majpanel/standard#readme';
+    const repositoryUrl = 'https://github.com/MajPanel/majpanel-bundle';
+    const docsUrl = `${repositoryUrl}#readme`;
 
     return (
         <Box className="min-h-screen bg-slate-950 text-white">
